@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planet Fitness | Rediseño Elite</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">PLANET <span class="yellow-txt">FITNESS</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#entrenadores">Entrenadores</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+            </ul>
+            <button class="btn-top">MI CUENTA</button>
+        </nav>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-overlay"></div>
+        <div class="content-wrapper">
+            <div class="slogan-container">
+                <h3>ENTRENA A TU RITMO</h3>
+                <h1>SIN <span class="highlight">PLAZOS</span> <br> FORZOSOS</h1>
+            </div>
+
+            <div class="promo-card">
+                <div class="badge">¡ÚLTIMOS DÍAS!</div>
+                <div class="pricing">
+                    <div class="price-group">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="concept">INSCRIPCIÓN</span>
+                    </div>
+                    <div class="plus">+</div>
+                    <div class="price-group">
+                        <span class="currency">$</span>
+                        <span class="amount">0</span>
+                        <span class="concept">ANUALIDAD*</span>
+                    </div>
+                </div>
+                <button class="btn-cta pulse">¡INSCRÍBETE YA!</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="entrenadores" class="coaches-section">
+        <h2 class="section-title">ENTRENADORES EN TURNO</h2>
+        <div class="coaches-container">
+            <div class="coach-card">
+                <div class="status-badge pulse">● EN LÍNEA</div>
+                <div class="coach-avatar">💪</div>
+                <h3>Coach Aris</h3>
+                <p>Especialista en Cardio</p>
+            </div>
+            <div class="coach-card">
+                <div class="status-badge pulse">● EN LÍNEA</div>
+                <div class="coach-avatar">🏋️‍♂️</div>
+                <h3>Coach Mike</h3>
+                <p>Entrenamiento de Fuerza</p>
+            </div>
+            <div class="coach-card">
+                <div class="status-badge pulse">● EN LÍNEA</div>
+                <div class="coach-avatar">🧘‍♀️</div>
+                <h3>Coach Sofía</h3>
+                <p>Yoga y Flexibilidad</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="planes" class="membership-plans">
+        <h2 class="section-title">MEMBRESÍAS</h2>
+        <div class="plans-container">
+            <div class="plan-card" style="--delay: 0.1s">
+                <div class="plan-header">1 MES</div>
+                <div class="plan-price"><span class="currency">$</span><span class="amount">149</span></div>
+                <ul class="plan-features">
+                    <li>Acceso total al club</li>
+                    <li>WiFi de alta velocidad</li>
+                </ul>
+                <button class="btn-plan">ELEGIR PLAN</button>
+            </div>
+
+            <div class="plan-card featured" style="--delay: 0.2s">
+                <div class="popular-tag">RECOMENDADO</div>
+                <div class="plan-header">6 MESES</div>
+                <div class="plan-price"><span class="currency">$</span><span class="amount">700</span></div>
+                <ul class="plan-features">
+                    <li>Ahorro semestral</li>
+                    <li>Rutina personalizada</li>
+                </ul>
+                <button class="btn-plan gold">ELEGIR PLAN</button>
+            </div>
+
+            <div class="plan-card" style="--delay: 0.3s">
+                <div class="plan-header">1 AÑO</div>
+                <div class="plan-price"><span class="currency">$</span><span class="amount">899</span></div>
+                <ul class="plan-features">
+                    <li>Mejor tarifa anual</li>
+                    <li>Invitado gratis</li>
+                </ul>
+                <button class="btn-plan">ELEGIR PLAN</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="horarios" class="schedule-section">
+        <h2 class="section-title">HORARIOS DE CLASES</h2>
+        <div class="tabs-container">
+            <div class="tabs-header">
+                <button class="tab-btn active" onclick="openDay(event, 'Lunes')">LUN</button>
+                <button class="tab-btn" onclick="openDay(event, 'Martes')">MAR</button>
+                <button class="tab-btn" onclick="openDay(event, 'Miercoles')">MIE</button>
+                <button class="tab-btn" onclick="openDay(event, 'FinSemana')">S-D</button>
+            </div>
+
+            <div id="Lunes" class="tab-content active">
+                <div class="schedule-item"><span>Abierto (Área Pesas)</span> <strong>05:00 - 23:00</strong></div>
+                <div class="schedule-item"><span>Yoga Restaurativo</span> <strong>08:00 AM</strong></div>
+                <div class="schedule-item"><span>Cross Training</span> <strong>10:00 AM</strong></div>
+                <div class="schedule-item"><span>Spinning Pro</span> <strong>06:00 PM</strong></div>
+                <div class="schedule-item"><span>Boxeo Recreativo</span> <strong>08:00 PM</strong></div>
+            </div>
+
+            <div id="Martes" class="tab-content">
+                <div class="schedule-item"><span>Abierto (Área Pesas)</span> <strong>05:00 - 23:00</strong></div>
+                <div class="schedule-item"><span>Pilates Mat</span> <strong>09:00 AM</strong></div>
+                <div class="schedule-item"><span>Body Pump</span> <strong>11:00 AM</strong></div>
+                <div class="schedule-item"><span>Zumba Fitness</span> <strong>07:00 PM</strong></div>
+                <div class="schedule-item"><span>Jiu-Jitsu (Intro)</span> <strong>08:30 PM</strong></div>
+            </div>
+
+            <div id="Miercoles" class="tab-content">
+                <div class="schedule-item"><span>Abierto (Área Pesas)</span> <strong>05:00 - 23:00</strong></div>
+                <div class="schedule-item"><span>HIIT Explosivo</span> <strong>09:00 AM</strong></div>
+                <div class="schedule-item"><span>Gap (Glúteo/Abdomen)</span> <strong>10:30 AM</strong></div>
+                <div class="schedule-item"><span>Funcional Kids</span> <strong>04:00 PM</strong></div>
+                <div class="schedule-item"><span>Baile Latino</span> <strong>07:30 PM</strong></div>
+            </div>
+
+            <div id="FinSemana" class="tab-content">
+                <div class="schedule-item"><span>Sábado: Full Body</span> <strong>09:00 AM</strong></div>
+                <div class="schedule-item"><span>Sábado: Meditación</span> <strong>11:00 AM</strong></div>
+                <div class="schedule-item"><span>Domingo: Estiramiento</span> <strong>10:00 AM</strong></div>
+                <div class="schedule-item"><span>Cierre Fin de Semana</span> <strong>04:00 PM</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rutinas" class="routines-section">
+        <h2 class="section-title">RUTINAS SEMANALES</h2>
+        <div class="routines-container">
+            <div class="routine-card">
+                <div class="day-label">LUNES</div>
+                <h3>PECHO Y TRÍCEPS</h3>
+                <ul class="routine-list">
+                    <li>Press de Banca - 4x12</li>
+                    <li>Aperturas con Mancuerna - 3x15</li>
+                    <li>Fondos de Tríceps - 3x10</li>
+                </ul>
+            </div>
+            </div>
+    </section>
+
+    <footer class="legal-bar">
+        <p>&copy; <span id="year"></span> Planet Fitness. Válido al 9 de febrero de 2026.</p>
+    </footer>
+
+    <script>
+        function openDay(evt, dayName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) { tabcontent[i].classList.remove("active"); }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) { tablinks[i].className = tablinks[i].className.replace(" active", ""); }
+            document.getElementById(dayName).classList.add("active");
+            evt.currentTarget.className += " active";
+        }
+        // Actualiza el año automáticamente
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
